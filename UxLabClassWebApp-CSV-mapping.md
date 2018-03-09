@@ -1,5 +1,3 @@
-# UxLabClassWebApp CSV to UXI.GazeToolkit JSON GazeData mapping
-
 UXI.GazeToolkit accepts JSON array of [GazeData](https://github.com/uxifiit/UXI.GazeToolkit/blob/master/src/UXI.GazeToolkit/GazeData.cs) objects. To convert old UxLabClassWebApp CSV format into JSON array, follow this mapping guideline.
 
 
