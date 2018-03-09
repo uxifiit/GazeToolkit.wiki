@@ -1,7 +1,9 @@
 UXI.GazeToolkit accepts JSON array of [GazeData](https://github.com/uxifiit/UXI.GazeToolkit/blob/master/src/UXI.GazeToolkit/GazeData.cs) objects. To convert old UxLabClassWebApp CSV format into JSON array, follow this mapping guideline.
 
 
-# UxLabClassWebApp CSV format
+# UxLabClassWebApp CSV 
+
+Example of data in UxLabClassWebApp CSV format.
 
 ```
 TimeStamp;LeftEyePosition3D-X;LeftEyePosition3D-Y;LeftEyePosition3D-Z;LeftEyePosition3DRelative-X;LeftEyePosition3DRelative-Y;LeftEyePosition3DRelative-Z;LeftGazePoint2D-X;LeftGazePoint2D-Y;LeftGazePoint2Dsmooth-X;LeftGazePoint2Dsmooth-Y;LeftGazePoint3D-X;LeftGazePoint3D-Y;LeftGazePoint3D-Z;LeftPupilSize;LeftValidity;RightEyePosition3D-X;RightEyePosition3D-Y;RightEyePosition3D-Z;RightEyePosition3DRelative-X;RightEyePosition3DRelative-Y;RightEyePosition3DRelative-Z;RightGazePoint2D-X;RightGazePoint2D-Y;RightGazePoint2Dsmooth-X;RightGazePoint2Dsmooth-Y;RightGazePoint3D-X;RightGazePoint3D-Y;RightGazePoint3D-Z;RightPupilSize;RightValidity;TobiiTicks
