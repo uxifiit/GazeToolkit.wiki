@@ -12,7 +12,7 @@ TimeStamp;LeftEyePosition3D-X;LeftEyePosition3D-Y;LeftEyePosition3D-Z;LeftEyePos
 
 In UXI.GazeToolkit `GazeData`, data of individual eyes are separated into `LeftEye` and `RightEye` properties.
 Some properties requires value conversion from the CSV format (see Converters section below).
-Ignore `*-smooth` fields in CSV data.
+Ignore `*-smooth` fields in the CSV data.
 
 ```
 [{
@@ -46,7 +46,7 @@ Ignore `*-smooth` fields in CSV data.
 
 Converters needed to convert data from CSV format. 
 
-## ConverTimestamp
+## ConvertTimestamp
 
 Extract time from the DateTime timestamp in CSV:
 
